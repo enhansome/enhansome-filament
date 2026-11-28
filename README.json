@@ -327,8 +327,8 @@
             "id": 442865035,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-25T22:54:16Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-28T11:53:25Z",
+            "open_issues": 0,
             "owner": "shuvroroy",
             "repo": "filament-spatie-laravel-health",
             "stars": 197,
@@ -1328,7 +1328,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:33:43.829Z",
+    "last_updated": "2026-11-28T23:51:29.681Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome FilamentPHP stuff",
