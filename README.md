@@ -8,7 +8,7 @@
 
 <!-- subtitle -->
 
-A list of awesome [FilamentPHP](https://github.com/filamentphp/filament) ⭐ 32,599 | 🐛 14 | 🌐 PHP | 📅 2026-11-28 stuff.
+A list of awesome [FilamentPHP](https://github.com/filamentphp/filament) ⭐ 32,608 | 🐛 14 | 🌐 PHP | 📅 2026-11-29 stuff.
 
 <!-- image -->
 
@@ -58,10 +58,10 @@ Complete sections to cover functionality such as a CMS, blog, etc.
 
 Integrations with popular Laravel packages or core features:
 
-* [bezhanSalleh/filament-shield](https://github.com/bezhanSalleh/filament-shield) ⭐ 2,834 | 🐛 10 | 🌐 PHP | 📅 2026-11-01 - The easiest and most intuitive way to add access management to your Filament Admin Resources, Pages & Widgets through `spatie/laravel-permission`.
-* [shuvroroy/filament-spatie-laravel-backup](https://github.com/shuvroroy/filament-spatie-laravel-backup) ⭐ 278 | 🐛 0 | 🌐 PHP | 📅 2026-11-26 - Integrate with [`spatie/laravel-backup`](https://github.com/spatie/laravel-backup) ⭐ 6,032 | 🐛 2 | 🌐 PHP | 📅 2026-11-18.
-* [shuvroroy/filament-spatie-laravel-health](https://github.com/shuvroroy/filament-spatie-laravel-health) ⭐ 197 | 🐛 0 | 🌐 PHP | 📅 2026-11-28 - Monitor the health of a Laravel application using [`spatie/laravel-health`](https://github.com/spatie/laravel-health) ⭐ 899 | 🐛 0 | 🌐 PHP | 📅 2026-11-16.
-* [ralphjsmit/laravel-filament-seo](https://github.com/ralphjsmit/laravel-filament-seo) ⭐ 152 | 🐛 4 | 🌐 PHP | 📅 2026-11-27 - A package to combine the power of Laravel SEO and Filament Admin.
+* [bezhanSalleh/filament-shield](https://github.com/bezhanSalleh/filament-shield) ⭐ 2,833 | 🐛 10 | 🌐 PHP | 📅 2026-11-29 - The easiest and most intuitive way to add access management to your Filament Admin Resources, Pages & Widgets through `spatie/laravel-permission`.
+* [shuvroroy/filament-spatie-laravel-backup](https://github.com/shuvroroy/filament-spatie-laravel-backup) ⭐ 277 | 🐛 0 | 🌐 PHP | 📅 2026-11-29 - Integrate with [`spatie/laravel-backup`](https://github.com/spatie/laravel-backup) ⭐ 6,031 | 🐛 2 | 🌐 PHP | 📅 2026-11-18.
+* [shuvroroy/filament-spatie-laravel-health](https://github.com/shuvroroy/filament-spatie-laravel-health) ⭐ 196 | 🐛 0 | 🌐 PHP | 📅 2026-11-28 - Monitor the health of a Laravel application using [`spatie/laravel-health`](https://github.com/spatie/laravel-health) ⭐ 900 | 🐛 0 | 🌐 PHP | 📅 2026-11-16.
+* [ralphjsmit/laravel-filament-seo](https://github.com/ralphjsmit/laravel-filament-seo) ⭐ 151 | 🐛 4 | 🌐 PHP | 📅 2026-11-27 - A package to combine the power of Laravel SEO and Filament Admin.
 * [ramnzys/filament-email-log](https://github.com/ramnzys/filament-email-log) ⭐ 52 | 🐛 13 | 🌐 PHP | 📅 2024-03-15 - A Filament resource to view all Laravel sent emails.
 
 ## Data Imports
@@ -70,8 +70,8 @@ Integrations with popular Laravel packages or core features:
 
 ## Data Exports
 
-* [pxlrbt/filament-excel](https://github.com/pxlrbt/filament-excel) ⭐ 459 | 🐛 4 | 🌐 PHP | 📅 2026-11-09 - Excel Export for Filament Admin Resources.
-* [alperenersoy/filament-export](https://github.com/alperenersoy/filament-export) ⭐ 277 | 🐛 18 | 🌐 PHP | 📅 2026-10-13 - Customizable export and print functionality.
+* [pxlrbt/filament-excel](https://github.com/pxlrbt/filament-excel) ⭐ 457 | 🐛 4 | 🌐 PHP | 📅 2026-11-09 - Excel Export for Filament Admin Resources.
+* [alperenersoy/filament-export](https://github.com/alperenersoy/filament-export) ⭐ 276 | 🐛 18 | 🌐 PHP | 📅 2026-10-13 - Customizable export and print functionality.
 
 ## Filtering
 
@@ -83,14 +83,14 @@ Integrations with popular Laravel packages or core features:
 
 ## UI
 
-* [saade/filament-fullcalendar](https://github.com/saade/filament-fullcalendar) ⭐ 424 | 🐛 6 | 🌐 PHP | 📅 2026-11-26 - A Calendar widget for Filamant.
+* [saade/filament-fullcalendar](https://github.com/saade/filament-fullcalendar) ⭐ 423 | 🐛 6 | 🌐 PHP | 📅 2026-11-26 - A Calendar widget for Filamant.
 * [bezhanSalleh/filament-language-switch](https://github.com/bezhanSalleh/filament-language-switch) ⭐ 365 | 🐛 1 | 🌐 PHP | 📅 2026-11-27 - Zero config Language Switch (Changer/Localizer) plugin for Filamentphp Admin.
 * [cheesegrits/filament-google-maps](https://github.com/cheesegrits/filament-google-maps) ⭐ 324 | 🐛 79 | 🌐 PHP | 📅 2026-04-13 - A collection of Fields and Widgets to work with Google Maps.
 * [pxlrbt/filament-spotlight](https://github.com/pxlrbt/filament-spotlight) ⭐ 276 | 🐛 3 | 🌐 PHP | 📅 2026-10-07 - Quickly navigate your Filament pages.
 * [aymanalhattami/filament-page-with-sidebar](https://github.com/aymanalhattami/filament-page-with-sidebar) ⭐ 273 | 🐛 2 | 🌐 PHP | 📅 2026-06-22 - A sidebar for Filament Pages supporting RTL and LTR.
 * [awcodes/filament-quick-create](https://github.com/awcodes/filament-quick-create) ⭐ 250 | 🐛 0 | 🌐 PHP | 📅 2026-11-21 - Plugin for Filament Admin that adds a dropdown menu to the header to quickly create new items.
 * [pxlrbt/filament-environment-indicator](https://github.com/pxlrbt/filament-environment-indicator) ⭐ 152 | 🐛 0 | 🌐 PHP | 📅 2026-10-23 - Never confuse your tabs with different Filament environments again.
-* [awcodes/filament-badgeable-column](https://github.com/awcodes/filament-badgeable-column) ⭐ 146 | 🐛 0 | 🌐 PHP | 📅 2026-11-21 - Allows to append badges to Filament columns.
+* [awcodes/filament-badgeable-column](https://github.com/awcodes/filament-badgeable-column) ⭐ 146 | 🐛 1 | 🌐 PHP | 📅 2026-11-21 - Allows to append badges to Filament columns.
 * [webbingbrasil/filament-copyactions](https://github.com/webbingbrasil/filament-copyactions) ⭐ 93 | 🐛 2 | 🌐 PHP | 📅 2026-03-31 - A easy-to-use copy actions for Admin Pages, Tables and Form Fields.
 * [awcodes/filament-sticky-header](https://github.com/awcodes/filament-sticky-header) ⭐ 83 | 🐛 0 | 🌐 PHP | 📅 2026-11-21 - A plugin to make headers sticky when scrolling.
 * [MarJose123/filament-lockscreen](https://github.com/MarJose123/filament-lockscreen) ⭐ 61 | 🐛 0 | 🌐 PHP | 📅 2026-11-12 - A filament plugin that will allow to lock your app screen and be able to continue working after login.
@@ -99,10 +99,10 @@ Integrations with popular Laravel packages or core features:
 ## Fields
 
 * [LukasFreyCZ/filament-icon-picker](https://github.com/LukasFreyCZ/filament-icon-picker) ⭐ 164 | 🐛 20 | 🌐 PHP | 📅 2026-11-11 - An icon picker field for Filament.
-* [camya/filament-title-with-slug](https://github.com/camya/filament-title-with-slug) ⭐ 135 | 🐛 11 | 🌐 PHP | 📅 2024-04-01 - An advanced "Title With Slug"-input field.
+* [camya/filament-title-with-slug](https://github.com/camya/filament-title-with-slug) ⭐ 134 | 🐛 11 | 🌐 PHP | 📅 2024-04-01 - An advanced "Title With Slug"-input field.
 * [savannabits/filament-signature-pad](https://github.com/savannabits/filament-signature-pad) ⭐ 77 | 🐛 14 | 🌐 PHP | 📅 2026-01-12 - A signature pad field.
 * [lucasgiovanny/filament-multiselect-two-sides](https://github.com/lucasgiovanny/filament-multiselect-two-sides) ⭐ 67 | 🐛 4 | 🌐 PHP | 📅 2024-08-21 - A multiselect field with two sides.
-* [humaidem/filament-map-picker](https://github.com/humaidem/filament-map-picker) ⭐ 59 | 🐛 5 | 🌐 PHP | 📅 2023-11-20 - Filament Map Field.
+* [humaidem/filament-map-picker](https://github.com/humaidem/filament-map-picker) ⭐ 58 | 🐛 5 | 🌐 PHP | 📅 2023-11-20 - Filament Map Field.
 * [TappNetwork/filament-timezone-field](https://github.com/TappNetwork/filament-timezone-field) ⭐ 57 | 🐛 3 | 🌐 PHP | 📅 2026-07-04 - A Timezone field for FilamentPHP.
 * [creagia/filament-code-field](https://github.com/creagia/filament-code-field) ⭐ 57 | 🐛 1 | 🌐 PHP | 📅 2026-09-08 - A CodeMirror powered code field for the Filamentphp admin panel and form builder.
 * [yepsua/filament-rating-field](https://github.com/yepsua/filament-rating-field) ⭐ 47 | 🐛 3 | 🌐 PHP | 📅 2025-07-01 - Rating field for the Filament forms.
@@ -118,16 +118,16 @@ Integrations with popular Laravel packages or core features:
 
 ## Charts
 
-* [leandrocfe/filament-apex-charts](https://github.com/leandrocfe/filament-apex-charts) ⭐ 501 | 🐛 0 | 🌐 PHP | 📅 2026-11-22 - Apex Charts integration for Filament PHP.
+* [leandrocfe/filament-apex-charts](https://github.com/leandrocfe/filament-apex-charts) ⭐ 500 | 🐛 0 | 🌐 PHP | 📅 2026-11-29 - Apex Charts integration for Filament PHP.
 
 ## Analytics
 
-* [bezhanSalleh/filament-google-analytics](https://github.com/bezhanSalleh/filament-google-analytics) ⭐ 216 | 🐛 0 | 🌐 PHP | 📅 2026-11-05 - Google Analytics integration with the Filament Admin.
+* [bezhanSalleh/filament-google-analytics](https://github.com/bezhanSalleh/filament-google-analytics) ⭐ 215 | 🐛 0 | 🌐 PHP | 📅 2026-11-05 - Google Analytics integration with the Filament Admin.
 * [danilopolani/filament-plausible-widget](https://github.com/danilopolani/filament-plausible-widget) ⭐ 20 | 🐛 1 | 🌐 PHP | 📅 2025-04-22 - Add a fancy Plausible statistics widget to your Filament admin dashboard.
 
 ## MISC
 
-* [stechstudio/filament-impersonate](https://github.com/stechstudio/filament-impersonate) ⭐ 407 | 🐛 0 | 🌐 PHP | 📅 2026-11-26 - Impersonate another user out of Filament.
+* [stechstudio/filament-impersonate](https://github.com/stechstudio/filament-impersonate) ⭐ 406 | 🐛 0 | 🌐 PHP | 📅 2026-11-26 - Impersonate another user out of Filament.
 * [DutchCodingCompany/filament-socialite](https://github.com/DutchCodingCompany/filament-socialite) ⭐ 221 | 🐛 4 | 🌐 PHP | 📅 2026-10-13 - Add OAuth login through Laravel Socialite to Filament.
 * [xlite-dev/filament-impersonate](https://github.com/xlite-dev/filament-impersonate) ⭐ 47 | 🐛 0 | 🌐 PHP | 📅 2026-11-25 - Filament Impersonate is a plugin that allows you to authenticate as your users.
 
@@ -143,4 +143,4 @@ Integrations with popular Laravel packages or core features:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
