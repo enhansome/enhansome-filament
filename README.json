@@ -331,7 +331,7 @@
             "open_issues": 0,
             "owner": "shuvroroy",
             "repo": "filament-spatie-laravel-health",
-            "stars": 196,
+            "stars": 197,
             "topics": []
           },
           "first_seen": "2026-08-29T01:49:31.777Z"
@@ -684,8 +684,8 @@
             "id": 569459985,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-21T21:17:11Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-30T18:50:34Z",
+            "open_issues": 0,
             "owner": "awcodes",
             "repo": "filament-badgeable-column",
             "stars": 146,
@@ -1192,7 +1192,7 @@
             "id": 461983658,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-05T09:28:15Z",
+            "last_commit": "2026-11-30T13:52:52Z",
             "open_issues": 0,
             "owner": "bezhanSalleh",
             "repo": "filament-google-analytics",
@@ -1328,7 +1328,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T00:35:58.145Z",
+    "last_updated": "2026-12-01T08:39:10.082Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome FilamentPHP stuff",

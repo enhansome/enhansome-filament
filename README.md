@@ -8,7 +8,7 @@
 
 <!-- subtitle -->
 
-A list of awesome [FilamentPHP](https://github.com/filamentphp/filament) ⭐ 32,608 | 🐛 14 | 🌐 PHP | 📅 2026-11-29 stuff.
+A list of awesome [FilamentPHP](https://github.com/filamentphp/filament) ⭐ 32,612 | 🐛 15 | 🌐 PHP | 📅 2026-11-30 stuff.
 
 <!-- image -->
 
@@ -59,8 +59,8 @@ Complete sections to cover functionality such as a CMS, blog, etc.
 Integrations with popular Laravel packages or core features:
 
 * [bezhanSalleh/filament-shield](https://github.com/bezhanSalleh/filament-shield) ⭐ 2,833 | 🐛 10 | 🌐 PHP | 📅 2026-11-29 - The easiest and most intuitive way to add access management to your Filament Admin Resources, Pages & Widgets through `spatie/laravel-permission`.
-* [shuvroroy/filament-spatie-laravel-backup](https://github.com/shuvroroy/filament-spatie-laravel-backup) ⭐ 277 | 🐛 0 | 🌐 PHP | 📅 2026-11-29 - Integrate with [`spatie/laravel-backup`](https://github.com/spatie/laravel-backup) ⭐ 6,031 | 🐛 2 | 🌐 PHP | 📅 2026-11-18.
-* [shuvroroy/filament-spatie-laravel-health](https://github.com/shuvroroy/filament-spatie-laravel-health) ⭐ 196 | 🐛 0 | 🌐 PHP | 📅 2026-11-28 - Monitor the health of a Laravel application using [`spatie/laravel-health`](https://github.com/spatie/laravel-health) ⭐ 900 | 🐛 0 | 🌐 PHP | 📅 2026-11-16.
+* [shuvroroy/filament-spatie-laravel-backup](https://github.com/shuvroroy/filament-spatie-laravel-backup) ⭐ 277 | 🐛 0 | 🌐 PHP | 📅 2026-11-29 - Integrate with [`spatie/laravel-backup`](https://github.com/spatie/laravel-backup) ⭐ 6,031 | 🐛 2 | 🌐 PHP | 📅 2026-11-30.
+* [shuvroroy/filament-spatie-laravel-health](https://github.com/shuvroroy/filament-spatie-laravel-health) ⭐ 197 | 🐛 0 | 🌐 PHP | 📅 2026-11-28 - Monitor the health of a Laravel application using [`spatie/laravel-health`](https://github.com/spatie/laravel-health) ⭐ 900 | 🐛 0 | 🌐 PHP | 📅 2026-11-16.
 * [ralphjsmit/laravel-filament-seo](https://github.com/ralphjsmit/laravel-filament-seo) ⭐ 151 | 🐛 4 | 🌐 PHP | 📅 2026-11-27 - A package to combine the power of Laravel SEO and Filament Admin.
 * [ramnzys/filament-email-log](https://github.com/ramnzys/filament-email-log) ⭐ 52 | 🐛 13 | 🌐 PHP | 📅 2024-03-15 - A Filament resource to view all Laravel sent emails.
 
@@ -90,7 +90,7 @@ Integrations with popular Laravel packages or core features:
 * [aymanalhattami/filament-page-with-sidebar](https://github.com/aymanalhattami/filament-page-with-sidebar) ⭐ 273 | 🐛 2 | 🌐 PHP | 📅 2026-06-22 - A sidebar for Filament Pages supporting RTL and LTR.
 * [awcodes/filament-quick-create](https://github.com/awcodes/filament-quick-create) ⭐ 250 | 🐛 0 | 🌐 PHP | 📅 2026-11-21 - Plugin for Filament Admin that adds a dropdown menu to the header to quickly create new items.
 * [pxlrbt/filament-environment-indicator](https://github.com/pxlrbt/filament-environment-indicator) ⭐ 152 | 🐛 0 | 🌐 PHP | 📅 2026-10-23 - Never confuse your tabs with different Filament environments again.
-* [awcodes/filament-badgeable-column](https://github.com/awcodes/filament-badgeable-column) ⭐ 146 | 🐛 1 | 🌐 PHP | 📅 2026-11-21 - Allows to append badges to Filament columns.
+* [awcodes/filament-badgeable-column](https://github.com/awcodes/filament-badgeable-column) ⭐ 146 | 🐛 0 | 🌐 PHP | 📅 2026-11-30 - Allows to append badges to Filament columns.
 * [webbingbrasil/filament-copyactions](https://github.com/webbingbrasil/filament-copyactions) ⭐ 93 | 🐛 2 | 🌐 PHP | 📅 2026-03-31 - A easy-to-use copy actions for Admin Pages, Tables and Form Fields.
 * [awcodes/filament-sticky-header](https://github.com/awcodes/filament-sticky-header) ⭐ 83 | 🐛 0 | 🌐 PHP | 📅 2026-11-21 - A plugin to make headers sticky when scrolling.
 * [MarJose123/filament-lockscreen](https://github.com/MarJose123/filament-lockscreen) ⭐ 61 | 🐛 0 | 🌐 PHP | 📅 2026-11-12 - A filament plugin that will allow to lock your app screen and be able to continue working after login.
@@ -122,7 +122,7 @@ Integrations with popular Laravel packages or core features:
 
 ## Analytics
 
-* [bezhanSalleh/filament-google-analytics](https://github.com/bezhanSalleh/filament-google-analytics) ⭐ 215 | 🐛 0 | 🌐 PHP | 📅 2026-11-05 - Google Analytics integration with the Filament Admin.
+* [bezhanSalleh/filament-google-analytics](https://github.com/bezhanSalleh/filament-google-analytics) ⭐ 215 | 🐛 0 | 🌐 PHP | 📅 2026-11-30 - Google Analytics integration with the Filament Admin.
 * [danilopolani/filament-plausible-widget](https://github.com/danilopolani/filament-plausible-widget) ⭐ 20 | 🐛 1 | 🌐 PHP | 📅 2025-04-22 - Add a fancy Plausible statistics widget to your Filament admin dashboard.
 
 ## MISC
@@ -143,4 +143,4 @@ Integrations with popular Laravel packages or core features:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
