@@ -170,8 +170,8 @@
             "id": 553396102,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-25T18:00:43Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-02T14:38:26Z",
+            "open_issues": 4,
             "owner": "statikbe",
             "repo": "laravel-filament-chained-translation-manager",
             "stars": 95,
@@ -754,7 +754,7 @@
             "language": "PHP",
             "license": "MIT",
             "last_commit": "2026-11-12T08:00:25Z",
-            "open_issues": 0,
+            "open_issues": 2,
             "owner": "MarJose123",
             "repo": "filament-lockscreen",
             "stars": 61,
@@ -810,7 +810,7 @@
             "open_issues": 20,
             "owner": "GuavaCZ",
             "repo": "filament-icon-picker",
-            "stars": 164,
+            "stars": 165,
             "topics": []
           },
           "first_seen": "2026-08-29T01:49:31.777Z"
@@ -1282,7 +1282,7 @@
             "id": 475352040,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-10-13T12:29:10Z",
+            "last_commit": "2026-12-02T12:20:24Z",
             "open_issues": 4,
             "owner": "DutchCodingCompany",
             "repo": "filament-socialite",
@@ -1328,7 +1328,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:39:10.082Z",
+    "last_updated": "2026-12-02T15:13:46.779Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome FilamentPHP stuff",
